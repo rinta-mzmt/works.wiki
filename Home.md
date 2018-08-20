@@ -8,8 +8,8 @@
 
 
 ## ■コーディング
-### 「ヌキなび」全国システム統合
-全国11エリアある別個システムで稼動していたヌキなびの統合作業にて、view側のコーディング作業を担当しました。
+### 「ヌキなび」全国システム統合（2015）
+全国11エリアある別個システムで稼動していたヌキなびのシステム統合作業にて、view側のコーディング作業を担当しました。
 php+Smartyで動かしていたエリアがほとんどでしたが、[ヌキなび東海](https://www.nukinavi-toukai.com/)の採用していたC#(ASP.NET)で再構築することになり、主にコーディングを担当しました。現状、[ぬきなび首都圏](https://www.thecuban5.org/)がメインサイトになっています。
 
 ### 「ぬきなび」検索結果ページ メインカラム（2018）
@@ -55,7 +55,7 @@ reactを使用してUIを生成しています。
 * [出勤情報ページ](https://www.thecuban5.org/tokyo/m1/a1/gg34/4060/work.aspx)
 
 
-### ランクリード（ドライバー / パワフル）
+### ランクリード（ドライバー / パワフル）（2018）
 
 「ぬきなび」以外の自社媒体、求人サイト「[ランクリード ドライバー](https://dr.ranqlead.com/)」、「[ランクリード パワフル](https://pw.ranqlead.com/)」のコーディング作業。
 フレームワークはRuby on Railsを採用しています。
@@ -65,8 +65,8 @@ https://dr.ranqlead.com/
 
 
 ## その他
-* 「[ビストロ トネリコ](http://tonerico.tokyo/)」、bootstrapを使ったシングルページのHP
-* 道元坂にあるbar「ゴールデンボール」の[周年記念Tシャツ](https://user-images.githubusercontent.com/42287090/44342529-4a30eb80-a4c6-11e8-8051-1d2a18e79176.jpg)のデザイン（[制作過程](https://user-images.githubusercontent.com/42287090/44342528-4a30eb80-a4c6-11e8-94af-420bd2921b15.jpg)）
-* 日本大学歯学部日本拳法部の[大会記念Tシャツ](https://user-images.githubusercontent.com/42287090/44342532-4a30eb80-a4c6-11e8-8076-9232a79c17ba.jpg)の[デザイン](https://user-images.githubusercontent.com/42287090/44342533-4ac98200-a4c6-11e8-9656-5f3e42f3340e.png)
+* 道元坂にあるbar「ゴールデンボール」の[周年記念Tシャツ](https://user-images.githubusercontent.com/42287090/44342529-4a30eb80-a4c6-11e8-8051-1d2a18e79176.jpg)のデザイン（[制作過程](https://user-images.githubusercontent.com/42287090/44342528-4a30eb80-a4c6-11e8-94af-420bd2921b15.jpg)）（2014）
+* 「[ビストロ トネリコ](http://tonerico.tokyo/)」、bootstrapを使ったシングルページのHP（2017）
+* 日本大学歯学部日本拳法部の[大会記念Tシャツ](https://user-images.githubusercontent.com/42287090/44342532-4a30eb80-a4c6-11e8-8076-9232a79c17ba.jpg)の[デザイン](https://user-images.githubusercontent.com/42287090/44342533-4ac98200-a4c6-11e8-9656-5f3e42f3340e.png)（2018）
 
 

@@ -60,7 +60,6 @@ reactを使用してUIを生成しています。こちらも現状も運用さ�
 「ぬきなび」以外の自社媒体、求人サイト「[ランクリード ドライバー](https://dr.ranqlead.com/)」、「[ランクリード パワフル](https://pw.ranqlead.com/)」のコーディング作業。
 フレームワークはRuby on Railsを採用しています。
 
-https://dr.ranqlead.com/
 
 
 

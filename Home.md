@@ -1,12 +1,13 @@
 # 担当した主な案件
 
-## UIのデザイン
+## ■UIのデザイン
 「[ぬきなび](https://www.thecuban5.org/)」ポイントサービス（2014）
+---
 [ロゴデザイン](http://develop.media-craft.jp/matsumoto/point/index.php)含め、
 動線の設計、[UIのデザイン](http://develop.media-craft.jp/matsumoto/point-shop2/07_2.php)を担当しました。
 
 
-## コーディング
+## ■コーディング
 ### 「ヌキなび」全国システム統合
 全国11エリアある別個システムで稼動していたヌキなびの統合作業にて、view側のコーディング作業を担当しました。
 php+Smartyで動かしていたエリアがほとんどでしたが、[ヌキなび東海](https://www.nukinavi-toukai.com/)の採用していたC#(ASP.NET)で再構築することになり、主にコーディングを担当しました。現状、[ぬきなび首都圏](https://www.thecuban5.org/)がメインサイトになっています。
@@ -33,56 +34,36 @@ PVの落ち込みの対策の一環として、検索結果一覧ページの改
 * [ユーザーページ（PC）](https://www.thecuban5.org/top/half_ticket.aspx)
 * [ユーザーページ（SP）](https://www.thecuban5.org/sp/half_ticket.aspx)
 
-https://www.thecuban5.org/sp/half_ticket.aspx
-
 #### 「半額券エントリー」クライアント管理画面
 ※現状も運用されている管理画面なのでキャプチャのみです。
-* https://gyazo.com/8e0285732e0793412328b1e1d66e510b
-* https://gyazo.com/414deebd5dc2cd55409cac27bcf82f32
-* https://gyazo.com/6bad407c02b57fb3f27232eac48abc0d
+* [エントリー不可のスパン](https://gyazo.com/8e0285732e0793412328b1e1d66e510b)
+* [エントリー可能のスパン](https://gyazo.com/414deebd5dc2cd55409cac27bcf82f32)
+* [エントリーフォーム](https://gyazo.com/6bad407c02b57fb3f27232eac48abc0d)
 
-
-### 「接客中/待機中」設定画面（2016）
+### 「接客中/待機中」機能の実装（2016）
 reactを使用してUIを生成しています。
-※現状も運用されている管理画面なのでキャプチャのみです。
 
-**クライアント管理画面**
-https://gyazo.com/9172a996a787d596c46275b438b8f317/
+* [クライアント管理画面](https://gyazo.com/9172a996a787d596c46275b438b8f317/)
+
 設定のON/OFFと別画面で設定したキャストの出勤情報を連動させて、
 下記ユーザーページで動的に表示させます。
-主にhtml側のデータ呼び出し作業を担当。
+主にhtml側のデータ呼び出し作業を担当。（SP、ガラケーのページは割愛します）
 一部データ呼び出しメソッドの作成。
 
 **ユーザーページ**
-https://www.thecuban5.org/tokyo/m1/a1/gg34/4060/gal/
-https://www.thecuban5.org/tokyo/m1/a1/gg34/4060/work.aspx
+* [女の子一覧ページ](https://www.thecuban5.org/tokyo/m1/a1/gg34/4060/gal/)
+* [出勤情報ページ](https://www.thecuban5.org/tokyo/m1/a1/gg34/4060/work.aspx)
 
 
+### ランクリード（ドライバー / パワフル）
 
-
-ランクリード（ドライバー / パワフル）
-
-検索結果ページ、求人ページの一部のデザイン改修、コーディング
+「ぬきなび」以外の自社媒体、求人サイト「[ランクリード ドライバー](https://dr.ranqlead.com/)」、「[ランクリード パワフル]」(https://pw.ranqlead.com/)のコーディング作業。
+フレームワークはRuby on Railsを採用しています。
 
 https://dr.ranqlead.com/
 
 
 
-ランクリード（コーポレートサイト）
+## その他
+「[ビストロ トネリコ](http://tonerico.tokyo/)」、bootstrapを使ったシングルページのHP
 
-WP使用、サーバー設定、git導入
-
-https://www.ranqlead.jp/
-
-
-
-ランクリード（ファクタリング用問い合わせフォームLP）
-
-ruby on rails単体webアプリ
-
-https://www.inpakuto2.com/factoring/form/
-
-その他
-ビストロ トネリコ
-
-http://tonerico.tokyo/

@@ -65,5 +65,8 @@ https://dr.ranqlead.com/
 
 
 ## その他
-「[ビストロ トネリコ](http://tonerico.tokyo/)」、bootstrapを使ったシングルページのHP
+* 「[ビストロ トネリコ](http://tonerico.tokyo/)」、bootstrapを使ったシングルページのHP
+* 道元坂にあるbar「ゴールデンボール」の[周年記念Tシャツ](https://user-images.githubusercontent.com/42287090/44342529-4a30eb80-a4c6-11e8-8051-1d2a18e79176.jpg)のデザイン（[制作過程](https://user-images.githubusercontent.com/42287090/44342528-4a30eb80-a4c6-11e8-94af-420bd2921b15.jpg)）
+* 日本大学歯学部日本拳法部の[大会記念Tシャツ](https://user-images.githubusercontent.com/42287090/44342532-4a30eb80-a4c6-11e8-8076-9232a79c17ba.jpg)の[デザイン](https://user-images.githubusercontent.com/42287090/44342533-4ac98200-a4c6-11e8-9656-5f3e42f3340e.png)
+
 

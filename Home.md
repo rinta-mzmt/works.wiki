@@ -1,7 +1,8 @@
 # 担当した主な案件
 
 ## ■UIのデザイン
-自社ポータルサイト「[ヌキなび](https://www.thecuban5.org/)」ポイントサービス（2014）
+
+### 自社ポータルサイト「[ヌキなび](https://www.thecuban5.org/)」ポイントサービス（2014）
 ---
 [ロゴデザイン](http://develop.media-craft.jp/matsumoto/point/index.php)含め、
 動線の設計、[UIのデザイン](http://develop.media-craft.jp/matsumoto/point-shop2/07_2.php)を担当しました。
